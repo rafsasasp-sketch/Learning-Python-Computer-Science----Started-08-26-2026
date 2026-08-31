@@ -1,0 +1,20 @@
+def calculate_goal_difference(goals_scored, goals_conceded):
+difference = goals_scored - goals_conceded
+return difference
+
+print('----- GOAL DIFFERENCE SIMULATOR -----')
+goals_scored = int(input('Enter the number of goals scored: '))
+goals_conceded = int(input('Enter the number of goals conceded: '))
+
+# the function is called and the result is stored in a variable
+
+final_difference = calculate_goal_difference(goals_scored, goals_conceded)
+
+if final_difference > 0:
+print(f'The goal difference is positive: {final_difference}')
+
+elif final_difference < 0:
+print(f'The goal difference is negative: {final_difference}')
+
+else:
+print(f'The goal difference is zero: {final_difference}')
