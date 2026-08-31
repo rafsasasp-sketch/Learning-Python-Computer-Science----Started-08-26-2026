@@ -1,0 +1,11 @@
+def calculate_points(free, two_points, three_points):
+    total_points = (free * 1) + (two_points * 2) + (three_points * 3)
+    return total_points 
+
+free = int(input("Enter the number of free throws: "))
+two_points = int(input("Enter the number of 2-point baskets: "))
+three_points = int(input("Enter the number of 3-point baskets: "))
+
+total = calculate_points(free, two_points, three_points)
+
+print(f"Total points scored: {total}")
